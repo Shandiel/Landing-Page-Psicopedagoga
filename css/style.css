@@ -10,7 +10,7 @@
 *{
 margin: 0;
 padding: 0;
-box-sizing: border-box;
+
 font-family: 'Poppins', sans-serif;
 }
 h1{
@@ -135,7 +135,7 @@ header {
  #container-metodologia{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-    gap: 15px;
+    gap: 10px;
  }
  #container-metodologia p{
     color: var(--grafite);
@@ -228,7 +228,19 @@ header {
 
 
 /*locaizaçao*/
-
+/* Botão flutuante WhatsApp */
+#whatsapp-btn{
+position: fixed;
+bottom: 25px;
+right: 25px;
+background: #25D366;
+color: #fff;
+padding: 18px;
+border-radius: 50%;
+font-size: 28px;
+text-decoration: none;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
 /*rodape*/
 footer{
     background-color: var(--cor-segundaria);
